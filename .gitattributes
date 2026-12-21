@@ -1,0 +1,9 @@
+# Generated assets and scripts are compared byte-for-byte by the generator,
+# so keep their line endings stable across Windows, macOS and Linux checkouts.
+* text=auto
+*.svg text eol=lf
+*.json text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.yml text eol=lf
+*.gif binary

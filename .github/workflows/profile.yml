@@ -1,0 +1,66 @@
+name: Refresh profile graphics
+
+on:
+  schedule:
+    # 02:30 UTC every day = 08:00 IST
+    - cron: "30 2 * * *"
+  workflow_dispatch:
+    inputs:
+      refresh:
+        description: "Ignore the per-repository stats cache and re-fetch everything"
+        type: boolean
+        default: false
+  push:
+    branches: [main]
+    paths:
+      - "scripts/**"
+      - ".github/workflows/profile.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    name: Regenerate SVGs and README
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate profile graphics
+        env:
+          GITHUB_TOKEN: ${{ secrets.PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
+          REFRESH: ${{ github.event.inputs.refresh }}
+        run: |
+          if [ "$REFRESH" = "true" ]; then
+            python scripts/generate_profile.py --refresh
+          else
+            python scripts/generate_profile.py
+          fi
+
+      - name: Validate generated artefacts
+        run: python scripts/generate_profile.py --validate
+
+      - name: Commit when generated content changed
+        run: |
+          if git diff --quiet -- README.md assets data; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md assets data
+          git commit -m "chore(profile): refresh generated graphics"
+          git push

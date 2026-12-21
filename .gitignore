@@ -1,0 +1,7 @@
+# local preview tooling
+preview.html
+.preview/
+
+# python
+__pycache__/
+*.pyc
