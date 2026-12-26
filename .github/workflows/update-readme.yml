@@ -1,0 +1,80 @@
+name: Update profile README
+
+# Refreshes dark_mode.svg and light_mode.svg from live GitHub data.
+#
+# Commit-loop protection:
+#   1. Pushes that touch only the generated files are ignored (paths-ignore).
+#   2. A push made by the bot account is skipped by the job-level `if`.
+#   3. The bot commits with the built-in GITHUB_TOKEN, which does not start
+#      new workflow runs.
+#   4. The commit step only commits when dark_mode.svg, light_mode.svg or
+#      cache/ actually changed.
+
+on:
+  schedule:
+    # 02:30 UTC every day = 08:00 IST
+    - cron: "30 2 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths-ignore:
+      - "dark_mode.svg"
+      - "light_mode.svg"
+      - "cache/**"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-profile-readme
+  cancel-in-progress: false
+
+jobs:
+  update:
+    name: Refresh neofetch SVG cards
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    if: github.event_name != 'push' || github.actor != 'github-actions[bot]'
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements.txt
+
+      - name: Install dependencies
+        run: python -m pip install -r requirements.txt
+
+      - name: Check ACCESS_TOKEN secret
+        env:
+          ACCESS_TOKEN: ${{ secrets.ACCESS_TOKEN }}
+        run: |
+          if [ -z "$ACCESS_TOKEN" ]; then
+            echo "::error::Missing ACCESS_TOKEN repository secret. Add a GitHub token with the 'repo' and 'read:user' scopes (add 'read:org' for organization repositories) under Settings > Secrets and variables > Actions, or with: gh secret set ACCESS_TOKEN --repo YashPalav-26/YashPalav-26"
+            exit 1
+          fi
+
+      - name: Update SVG cards
+        env:
+          ACCESS_TOKEN: ${{ secrets.ACCESS_TOKEN }}
+          BIRTH_DATE: ${{ secrets.BIRTH_DATE }}
+          USER_NAME: ${{ vars.USER_NAME }}
+        run: python today.py
+
+      - name: Commit updated cards when they changed
+        run: |
+          git add dark_mode.svg light_mode.svg cache
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore(profile): refresh README"
+          git push

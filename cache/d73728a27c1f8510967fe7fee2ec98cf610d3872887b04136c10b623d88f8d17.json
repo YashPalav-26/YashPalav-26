@@ -1,0 +1,258 @@
+{
+  "repos": {
+    "Pranavibirmole30/complaint-portal": {
+      "additions": 257,
+      "deletions": 182,
+      "head_oid": "03ccc91fc060f1c6aaab8c455c68310ef2ffadb0",
+      "history_total": 9,
+      "my_commits": 1
+    },
+    "Tulsi2004/Jobportal_admin": {
+      "additions": 0,
+      "deletions": 0,
+      "head_oid": "24a23d4b68dc59133b022e9a2cb3538c46ba63b9",
+      "history_total": 13,
+      "my_commits": 0
+    },
+    "Tulsi2004/Jobportal_backend": {
+      "additions": 0,
+      "deletions": 0,
+      "head_oid": "73e6d37c1a840ec884a88c027332b4050d65805b",
+      "history_total": 60,
+      "my_commits": 0
+    },
+    "Tulsi2004/Jobportal_frontend": {
+      "additions": 221,
+      "deletions": 108,
+      "head_oid": "76a0ce664808832143803bda1a18e11cf9340ef3",
+      "history_total": 64,
+      "my_commits": 7
+    },
+    "Vraj-62/ApexScript": {
+      "additions": 0,
+      "deletions": 0,
+      "head_oid": "7d480808be2b70ecd6cc22a0098f27b55c254b8d",
+      "history_total": 1,
+      "my_commits": 0
+    },
+    "YashPalav-26/ApexScript-CodeEditor": {
+      "additions": 1378,
+      "deletions": 688,
+      "head_oid": "dcd261436647df5f7d29285ee883338ee49cb58a",
+      "history_total": 4,
+      "my_commits": 4
+    },
+    "YashPalav-26/Calculator": {
+      "additions": 241,
+      "deletions": 0,
+      "head_oid": "c6570d248c71576a225fd6de4415d852d03ee4e9",
+      "history_total": 2,
+      "my_commits": 2
+    },
+    "YashPalav-26/Climate-Insight": {
+      "additions": 435,
+      "deletions": 10,
+      "head_oid": "44e053061803c11a4d541befc8d02c1b0b8ae72d",
+      "history_total": 4,
+      "my_commits": 4
+    },
+    "YashPalav-26/Color-Cascade": {
+      "additions": 583,
+      "deletions": 10,
+      "head_oid": "a297bc13538fcce0a3c00172a35f1194e2f10dd7",
+      "history_total": 7,
+      "my_commits": 7
+    },
+    "YashPalav-26/ContactManagerBackend": {
+      "additions": 2692,
+      "deletions": 15,
+      "head_oid": "16e02f662792bcdfd8f9c2cb0da91e60b4047279",
+      "history_total": 4,
+      "my_commits": 4
+    },
+    "YashPalav-26/Ledger": {
+      "additions": 13339,
+      "deletions": 1685,
+      "head_oid": "b96cc70a75ab32be62f1bb4cea67f42993ff428b",
+      "history_total": 24,
+      "my_commits": 24
+    },
+    "YashPalav-26/Library-Management-System": {
+      "additions": 589,
+      "deletions": 2,
+      "head_oid": "be23b0c1f018c276dc7b210e8b148d0fd9a34013",
+      "history_total": 3,
+      "my_commits": 3
+    },
+    "YashPalav-26/Number-Hunt": {
+      "additions": 594,
+      "deletions": 296,
+      "head_oid": "89cd78194330194a8256c5a19c3a1eb56dc90977",
+      "history_total": 8,
+      "my_commits": 8
+    },
+    "YashPalav-26/Organise-It": {
+      "additions": 429,
+      "deletions": 13,
+      "head_oid": "fea9330f8e7e1cdfb28d9be58c59708e83260ec2",
+      "history_total": 7,
+      "my_commits": 7
+    },
+    "YashPalav-26/Pig-Game": {
+      "additions": 331,
+      "deletions": 2,
+      "head_oid": "8e3c9fbe051c83ba8e8981a1024dc89017c314c8",
+      "history_total": 3,
+      "my_commits": 3
+    },
+    "YashPalav-26/Pokedex": {
+      "additions": 123,
+      "deletions": 33,
+      "head_oid": "6bbfb0a2c1adafc701d172b6c0d9d6339574c33a",
+      "history_total": 7,
+      "my_commits": 7
+    },
+    "YashPalav-26/TodoReact": {
+      "additions": 4311,
+      "deletions": 118,
+      "head_oid": "c84870ba894643fc5e53258a76b9b0ed585c3c4c",
+      "history_total": 15,
+      "my_commits": 15
+    },
+    "YashPalav-26/TradePro": {
+      "additions": 20259,
+      "deletions": 4070,
+      "head_oid": "d57ce29242bbd85d45cf305ce7182ec465b48848",
+      "history_total": 62,
+      "my_commits": 62
+    },
+    "YashPalav-26/YashPalav-26": {
+      "additions": 599,
+      "deletions": 476,
+      "head_oid": "478866afa3b57bf308f4a4adbf8e375f43c6c6a9",
+      "history_total": 42,
+      "my_commits": 42
+    },
+    "YashPalav-26/daisy-flappy": {
+      "additions": 5665,
+      "deletions": 17,
+      "head_oid": "63c43c946a2c68f4268c40c04da157afe34f3154",
+      "history_total": 4,
+      "my_commits": 4
+    },
+    "YashPalav-26/fluid-deck": {
+      "additions": 107965,
+      "deletions": 32649,
+      "head_oid": "ac7367743f0bc6b487c2d9b12ea4ddd24d92daf7",
+      "history_total": 1088,
+      "my_commits": 1088
+    },
+    "YashPalav-26/java-dsa-foundations": {
+      "additions": 3842,
+      "deletions": 451,
+      "head_oid": "79bb6dce7a7f4e9a313aa7519f8557a850cdb971",
+      "history_total": 101,
+      "my_commits": 101
+    },
+    "YashPalav-26/medbook": {
+      "additions": 48599,
+      "deletions": 13084,
+      "head_oid": "42e38cf2e7c790b46b4953b9f56f9c690b3c4aef",
+      "history_total": 512,
+      "my_commits": 512
+    },
+    "YashPalav-26/phxcode": {
+      "additions": 26526,
+      "deletions": 1135,
+      "head_oid": "2746b9bc7fe15a76a52e36715ea7cde5f8fd7d2c",
+      "history_total": 74,
+      "my_commits": 74
+    },
+    "YashPalav-26/portfolio-yash": {
+      "additions": 20470,
+      "deletions": 3613,
+      "head_oid": "d0c32f946d51157045056a0c06f27adddca3e309",
+      "history_total": 129,
+      "my_commits": 129
+    },
+    "YashPalav-26/snapctx": {
+      "additions": 7636,
+      "deletions": 564,
+      "head_oid": "afc491b9752453a9f64f939d97cf93cbe48fdf56",
+      "history_total": 45,
+      "my_commits": 45
+    },
+    "YashPalav-26/workout-planner": {
+      "additions": 296859,
+      "deletions": 283386,
+      "head_oid": "e324dcd259ab867a4cf3f2e366c7800670faa6ac",
+      "history_total": 68,
+      "my_commits": 68
+    },
+    "kameshnerpagar/EMI-Guardian-": {
+      "additions": 0,
+      "deletions": 0,
+      "head_oid": "145ff27c0e4cd1feae242f214d33ef4cef254dae",
+      "history_total": 1,
+      "my_commits": 0
+    },
+    "krutiktikam02/job_portal-main-": {
+      "additions": 0,
+      "deletions": 0,
+      "head_oid": "30adeee74529addb7d7f8007602299616ce19f68",
+      "history_total": 9,
+      "my_commits": 0
+    },
+    "talent-corner-in/JobPortalAdmin": {
+      "additions": 713,
+      "deletions": 207,
+      "head_oid": "3dd4d2939237a690956443860afb4a40390d1558",
+      "history_total": 21,
+      "my_commits": 11
+    },
+    "talent-corner-in/JobPortalBackend": {
+      "additions": 3582,
+      "deletions": 2492,
+      "head_oid": "3fafa735fa21efcf31d99f54a15bddae382d72c9",
+      "history_total": 136,
+      "my_commits": 88
+    },
+    "talent-corner-in/JobPortalFrontend": {
+      "additions": 10528,
+      "deletions": 5430,
+      "head_oid": "7f6ec60e793fdb15ffca85ec04bb6d38dce04a28",
+      "history_total": 70,
+      "my_commits": 50
+    },
+    "talent-corner-in/data-scraper": {
+      "additions": 395712,
+      "deletions": 254,
+      "head_oid": "01b7899d75c1255d0d458fc4a110ad41986c42ae",
+      "history_total": 15,
+      "my_commits": 14
+    },
+    "talentcorner1209-source/saarthiq-frontend": {
+      "additions": 0,
+      "deletions": 0,
+      "head_oid": "2a976057fbdea2476dc3c680bf2923c2e56bce2c",
+      "history_total": 59,
+      "my_commits": 0
+    },
+    "talentcorner1209-source/saarthiq1": {
+      "additions": 540,
+      "deletions": 1034,
+      "head_oid": "3563a42ad456d1384017e5c22bed6aee84466a69",
+      "history_total": 153,
+      "my_commits": 1
+    },
+    "tanmaymahadik2709-gif/Clinic-Appointment-Management-System": {
+      "additions": 0,
+      "deletions": 0,
+      "head_oid": "3adb8a796821c1eb67efce6027f81ae569cbaf1f",
+      "history_total": 3,
+      "my_commits": 0
+    }
+  },
+  "username": "YashPalav-26",
+  "version": 1
+}
