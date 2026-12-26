@@ -1,4 +1,4 @@
-# Generated assets and scripts are compared byte-for-byte by the generator,
+# Generated cards and cache files are compared byte-for-byte by today.py,
 # so keep their line endings stable across Windows, macOS and Linux checkouts.
 * text=auto
 *.svg text eol=lf
