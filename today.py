@@ -620,7 +620,7 @@ def build_updates(stats: dict, username: str, title_name: str = "Yash Palav") ->
         ),
     }
     description = (
-        f"Neofetch-style terminal card for {title_name} (@{username}): ASCII portrait on the left; "
+        f"Neofetch-style terminal card for {title_name} (@{username}): animated pixel-art avatar on the left; "
         f"profile rows, contact links and live GitHub stats on the right. "
         f"Uptime {stats['uptime']}; {stats['repos']:,} repositories "
         f"({stats['contributed']:,} contributed to), {stats['stars']:,} stars, "
