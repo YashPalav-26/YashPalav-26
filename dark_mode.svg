@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="908" height="296" viewBox="0 0 908 296" role="img" aria-labelledby="title desc" font-family="Consolas, SFMono-Regular, ui-monospace, monospace" font-size="13">
+<svg xmlns="http://www.w3.org/2000/svg" width="836" height="360" viewBox="0 0 836 360" role="img" aria-labelledby="title desc" font-family="Consolas, SFMono-Regular, ui-monospace, monospace" font-size="13.5">
 <style>
 .key {fill: #ffa657;}
 .value {fill: #a5d6ff;}
@@ -10,33 +10,34 @@
 text, tspan {white-space: pre;}
 </style>
 <title id="title">Yash Palav (@YashPalav-26) — GitHub neofetch profile</title>
-<desc id="desc">Neofetch-style terminal card for Yash Palav (@YashPalav-26): animated pixel-art avatar on the left; profile rows, contact links and live GitHub stats on the right. Uptime 19 years, 10 months, 12 days; 22 repositories (36 contributed to), 38 stars, 2,396 default-branch commits, 3,848 total contributions, 12 followers and 617,329 lines of code (985,009 added, 367,680 deleted).</desc>
-<rect x="0.5" y="0.5" width="907" height="295" rx="15" fill="#161b22" stroke="#30363d"/>
+<desc id="desc">Neofetch-style three-band terminal card for Yash Palav (@YashPalav-26) below an animated pixel-art avatar banner. Band 1: profile rows and contact links. Band 2: stack and projects. Band 3: live GitHub stats. Uptime 19 years, 10 months, 12 days; 22 repositories (36 contributed to), 38 stars, 2,396 default-branch commits, 3,848 total contributions, 12 followers and 617,329 lines of code (985,009 added, 367,680 deleted).</desc>
+<rect x="0.5" y="0.5" width="835" height="359" rx="15" fill="#161b22" stroke="#30363d"/>
 <!-- Stats: Repos = owned non-fork repos (public + private); Contributed = accessible non-fork repos (owner, collaborator, org member); Stars = stars on owned repos; Commits = default-branch commits authored by you in those repos; Contributions = GitHub Total Contributions (commits, PRs, issues, reviews); Followers = GitHub followers; Lines of Code = added minus deleted lines in those commits. -->
-<line x1="473.5" y1="20" x2="473.5" y2="276" stroke="#30363d" stroke-width="1"/>
-<text class="text" x="18" y="32"><tspan class="value">yash@palav </tspan><tspan class="cc">---------------------------------------------</tspan></text>
-<text class="text" x="18" y="52"><tspan class="cc">. </tspan><tspan class="key">OS</tspan>:<tspan class="cc"> .......................................... </tspan><tspan class="value">Windows</tspan></text>
-<text class="text" x="18" y="72"><tspan class="cc">. </tspan><tspan class="key">Uptime</tspan>:<tspan class="cc" id="uptime_data_dots"> ................. </tspan><tspan class="value" id="uptime_data">19 years, 10 months, 12 days</tspan></text>
-<text class="text" x="18" y="92"><tspan class="cc">. </tspan><tspan class="key">Kernel</tspan>:<tspan class="cc"> ......................... </tspan><tspan class="value">Full-Stack Developer</tspan></text>
-<text class="text" x="18" y="112"><tspan class="cc">. </tspan><tspan class="key">IDE</tspan>:<tspan class="cc"> ..................... </tspan><tspan class="value">VS Code, IntelliJ IDEA, Zed</tspan></text>
-<text class="text" x="18" y="132"><tspan class="cc">. </tspan><tspan class="key">Tools</tspan>:<tspan class="cc"> .......... </tspan><tspan class="value">Git, GitHub, Docker, Postman, Vercel</tspan></text>
-<text class="text" x="18" y="152"><tspan class="cc">.</tspan></text>
-<text class="text" x="18" y="172"><tspan class="cc">. </tspan><tspan class="key">Programming</tspan>:<tspan class="cc"> .... </tspan><tspan class="value">Python, TypeScript, Java, JavaScript</tspan></text>
-<text class="text" x="18" y="192"><tspan class="cc">. </tspan><tspan class="key">Frontend</tspan>:<tspan class="cc"> ............. </tspan><tspan class="value">React, Next.js, HTML/CSS, Vite</tspan></text>
-<text class="text" x="18" y="212"><tspan class="cc">. </tspan><tspan class="key">Backend</tspan>:<tspan class="cc"> ................. </tspan><tspan class="value">Node.js, Spring Boot, MySQL</tspan></text>
-<text class="text" x="18" y="232"><tspan class="cc">. </tspan><tspan class="key">Projects</tspan>:<tspan class="cc"> </tspan><tspan class="value">fluid-deck, portfolio-yash, medbook, phxcode</tspan></text>
-<text class="text" x="18" y="252"><tspan class="cc">. </tspan><tspan class="key">Hobbies</tspan>:<tspan class="cc"> ............ </tspan><tspan class="value">Cycling, Music, Crafting, Travel</tspan></text>
-<text class="text" x="492.2" y="32"><tspan class="value">- Contact </tspan><tspan class="cc">-----------------------------------------</tspan></text>
-<text class="text" x="492.2" y="52"><tspan class="cc">. </tspan><tspan class="key">Email</tspan>:<tspan class="cc"> .................... </tspan><tspan class="value">yashpalav48@gmail.com</tspan></text>
-<text class="text" x="492.2" y="72"><tspan class="cc">. </tspan><tspan class="key">Website</tspan>:<tspan class="cc"> ................... </tspan><tspan class="value">yashpalav.vercel.app</tspan></text>
-<text class="text" x="492.2" y="92"><tspan class="cc">. </tspan><tspan class="key">LinkedIn</tspan>:<tspan class="cc"> ............. </tspan><tspan class="value">linkedin.com/in/yashpalav</tspan></text>
-<text class="text" x="492.2" y="112"><tspan class="cc">. </tspan><tspan class="key">X</tspan>:<tspan class="cc"> ................................. </tspan><tspan class="value">@yashpalav26</tspan></text>
-<text class="text" x="492.2" y="132"><tspan class="cc">. </tspan><tspan class="key">Instagram</tspan>:<tspan class="cc"> ........................ </tspan><tspan class="value">_highkeyyash_</tspan></text>
-<text class="text" x="492.2" y="152"><tspan class="cc">. </tspan><tspan class="key">Discord</tspan>:<tspan class="cc"> ............................. </tspan><tspan class="value">chadtopato</tspan></text>
-<text class="text" x="492.2" y="172"><tspan class="cc">.</tspan></text>
-<text class="text" x="492.2" y="192"><tspan class="value">- GitHub Stats </tspan><tspan class="cc">------------------------------------</tspan></text>
-<text class="text" x="492.2" y="212"><tspan class="cc">. </tspan><tspan class="key">Repos</tspan>:<tspan class="cc" id="repo_data_dots"> .. </tspan><tspan class="value" id="repo_data">22</tspan> {<tspan class="key">Contributed</tspan>: <tspan class="cc" id="contrib_data_dots"> .. </tspan><tspan class="value" id="contrib_data">36</tspan>} | <tspan class="key">Stars</tspan>:<tspan class="cc" id="star_data_dots"> .. </tspan><tspan class="value" id="star_data">38</tspan></text>
-<text class="text" x="492.2" y="232"><tspan class="cc">. </tspan><tspan class="key">Commits</tspan>:<tspan class="cc" id="commit_data_dots"> ...... </tspan><tspan class="value" id="commit_data">2,396</tspan> | <tspan class="key">Followers</tspan>:<tspan class="cc" id="follower_data_dots"> ........... </tspan><tspan class="value" id="follower_data">12</tspan></text>
-<text class="text" x="492.2" y="252"><tspan class="cc">. </tspan><tspan class="key">Contributions</tspan>:<tspan class="cc" id="contributions_data_dots"> ............................ </tspan><tspan class="value" id="contributions_data">3,848</tspan></text>
-<text class="text" x="492.2" y="272"><tspan class="cc">. </tspan><tspan class="key">Lines of Code</tspan>:<tspan class="cc" id="loc_data_dots"> ... </tspan><tspan class="value" id="loc_data">617,329</tspan> (<tspan class="addColor" id="loc_add">985,009</tspan><tspan class="addColor">++</tspan>, <tspan class="delColor" id="loc_del">367,680</tspan><tspan class="delColor">--</tspan>)</text>
+<line x1="439" y1="14" x2="439" y2="164" stroke="#30363d" stroke-width="1"/>
+<line x1="20" y1="170.5" x2="816" y2="170.5" stroke="#30363d" stroke-width="1"/>
+<line x1="20" y1="272.5" x2="816" y2="272.5" stroke="#30363d" stroke-width="1"/>
+<text class="text" x="24" y="28"><tspan class="value">yash@palav </tspan><tspan class="cc">-------------------------------------</tspan></text>
+<text class="text" x="24" y="49"><tspan class="cc">. </tspan><tspan class="key">OS</tspan>:<tspan class="cc"> ................................... </tspan><tspan class="value">Windows</tspan></text>
+<text class="text" x="24" y="70"><tspan class="cc">. </tspan><tspan class="key">Uptime</tspan>:<tspan class="cc" id="uptime_data_dots"> ......... </tspan><tspan class="value" id="uptime_data">19 years, 10 months, 12 days</tspan></text>
+<text class="text" x="24" y="91"><tspan class="cc">. </tspan><tspan class="key">Kernel</tspan>:<tspan class="cc"> ................. </tspan><tspan class="value">Full-Stack Developer</tspan></text>
+<text class="text" x="24" y="112"><tspan class="cc">. </tspan><tspan class="key">IDE</tspan>:<tspan class="cc"> ............. </tspan><tspan class="value">VS Code, IntelliJ IDEA, Zed</tspan></text>
+<text class="text" x="24" y="133"><tspan class="cc">. </tspan><tspan class="key">Tools</tspan>:<tspan class="cc"> .. </tspan><tspan class="value">Git, GitHub, Docker, Postman, Vercel</tspan></text>
+<text class="text" x="24" y="154"><tspan class="cc">. </tspan><tspan class="key">Hobbies</tspan>:<tspan class="cc"> .... </tspan><tspan class="value">Cycling, Music, Crafting, Travel</tspan></text>
+<text class="text" x="453.3" y="28"><tspan class="value">- Contact </tspan><tspan class="cc">-------------------------------</tspan></text>
+<text class="text" x="453.3" y="49"><tspan class="cc">. </tspan><tspan class="key">Email</tspan>:<tspan class="cc"> .......... </tspan><tspan class="value">yashpalav48@gmail.com</tspan></text>
+<text class="text" x="453.3" y="70"><tspan class="cc">. </tspan><tspan class="key">Website</tspan>:<tspan class="cc"> ......... </tspan><tspan class="value">yashpalav.vercel.app</tspan></text>
+<text class="text" x="453.3" y="91"><tspan class="cc">. </tspan><tspan class="key">LinkedIn</tspan>:<tspan class="cc"> ... </tspan><tspan class="value">linkedin.com/in/yashpalav</tspan></text>
+<text class="text" x="453.3" y="112"><tspan class="cc">. </tspan><tspan class="key">X</tspan>:<tspan class="cc"> ....................... </tspan><tspan class="value">@yashpalav26</tspan></text>
+<text class="text" x="453.3" y="133"><tspan class="cc">. </tspan><tspan class="key">Instagram</tspan>:<tspan class="cc"> .............. </tspan><tspan class="value">_highkeyyash_</tspan></text>
+<text class="text" x="453.3" y="154"><tspan class="cc">. </tspan><tspan class="key">Discord</tspan>:<tspan class="cc"> ................... </tspan><tspan class="value">chadtopato</tspan></text>
+<text class="text" x="24" y="193.5"><tspan class="value">- Stack &amp; Projects </tspan><tspan class="cc">---------------------------------------------------------------------------</tspan></text>
+<text class="text" x="24" y="214.5"><tspan class="cc">. </tspan><tspan class="key">Programming</tspan>:<tspan class="cc"> .......................................... </tspan><tspan class="value">Python, TypeScript, Java, JavaScript</tspan></text>
+<text class="text" x="24" y="235.5"><tspan class="cc">. </tspan><tspan class="key">Frontend</tspan>:<tspan class="cc"> ..... </tspan><tspan class="value">React, Next.js, HTML/CSS, Vite</tspan></text>
+<text class="text" x="453.3" y="235.5"><tspan class="cc">. </tspan><tspan class="key">Backend</tspan>:<tspan class="cc"> .. </tspan><tspan class="value">Node.js, Spring Boot, MySQL</tspan></text>
+<text class="text" x="24" y="256.5"><tspan class="cc">. </tspan><tspan class="key">Projects</tspan>:<tspan class="cc"> ..................................... </tspan><tspan class="value">fluid-deck, portfolio-yash, medbook, phxcode</tspan></text>
+<text class="text" x="24" y="296"><tspan class="value">- GitHub Stats </tspan><tspan class="cc">-------------------------------------------------------------------------------</tspan></text>
+<text class="text" x="24" y="317"><tspan class="cc">. </tspan><tspan class="key">Repos</tspan>:<tspan class="cc" id="repo_data_dots"> .. </tspan><tspan class="value" id="repo_data">22</tspan> {<tspan class="key">Contributed</tspan>: <tspan class="cc" id="contrib_data_dots"> . </tspan><tspan class="value" id="contrib_data">36</tspan>} | <tspan class="key">Stars</tspan>:<tspan class="cc" id="star_data_dots"> .. </tspan><tspan class="value" id="star_data">38</tspan></text>
+<text class="text" x="453.3" y="317"><tspan class="cc">. </tspan><tspan class="key">Commits</tspan>:<tspan class="cc" id="commit_data_dots"> ..... </tspan><tspan class="value" id="commit_data">2,396</tspan> | <tspan class="key">Followers</tspan>:<tspan class="cc" id="follower_data_dots"> .. </tspan><tspan class="value" id="follower_data">12</tspan></text>
+<text class="text" x="24" y="338"><tspan class="cc">. </tspan><tspan class="key">Contributions</tspan>:<tspan class="cc" id="contributions_data_dots"> ....... </tspan><tspan class="value" id="contributions_data">3,848</tspan></text>
+<text class="text" x="315.6" y="338"><tspan class="cc">. </tspan><tspan class="key">Lines of Code</tspan>:<tspan class="cc" id="loc_data_dots"> .......... </tspan><tspan class="value" id="loc_data">617,329</tspan> (<tspan class="addColor" id="loc_add">985,009</tspan><tspan class="addColor">++</tspan>, <tspan class="delColor" id="loc_del">367,680</tspan><tspan class="delColor">--</tspan>)</text>
 </svg>

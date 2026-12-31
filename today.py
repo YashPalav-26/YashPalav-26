@@ -40,35 +40,45 @@ REQUEST_TIMEOUT = 30
 MAX_RETRIES = 3
 MAX_RATE_WAIT = 90  # seconds; longer rate-limit windows abort the run cleanly
 
-# Layout constants — these must match the two-column text grid in both SVG files.
-# The card is 908x296 with font-size 13 (one cell = 13px * 0.6 = 7.8px wide).
-# Left column: x=18, 56 cells, ends at 454.8px. Divider at x=473.5.
-# Right column: x=492.2, 51 cells, ends at 890.0px, inside 908px.
-LEFT_X = 18
-RIGHT_X = 492.2
-TOP_Y = 32
-LINE_HEIGHT = 20
-LEFT_END = 56
-RIGHT_END = 51
+# Layout constants — these must match the three-band text grid in both SVG files.
+# The card is 836x360 with font-size 13.5 (one cell = 13.5px * 0.6 = 8.1px wide).
+# Band 1: left column x=24 (48 cells), divider x=439, right column x=453.3 (41 cells).
+# Full-width rows start at x=24 with 94 cells: ends at 785.4px (0.60em) or 810.8px
+# (0.62em fallback), inside the 836px card.
+# Band 3 row 2 right half: x=315.6 (58 cells), ends at 785.4px (0.60em) or 801.1px
+# (0.62em fallback).
+LEFT_X = 24
+RIGHT_X = 453.3
+LOC_X = 315.6
+TOP_Y = 28
+LINE_HEIGHT = 21
+LEFT_END = 48
+RIGHT_END = 41
+FULL_END = 94
 
 # Absolute end columns (in monospace characters from each column's x) per value.
+# Band 1 left column.
 UPTIME_PREFIX = ". Uptime:"
 UPTIME_END = LEFT_END
+# Band 3 row 1 left half: . Repos: ... {Contributed: ...} | Stars: ...
 REPO_PREFIX = ". Repos:"
 REPO_END = 14
 CONTRIB_PREFIX_LEN = REPO_END + len(" {Contributed: ")  # 29
-CONTRIB_END = 35
-STAR_PREFIX_LEN = CONTRIB_END + len("} | Stars:")  # 45
-STAR_END = RIGHT_END
+CONTRIB_END = 34
+STAR_PREFIX_LEN = CONTRIB_END + len("} | Stars:")  # 44
+STAR_END = 50
+# Band 3 row 1 right half: . Commits: ... | Followers: ...
 COMMIT_PREFIX = ". Commits:"
-COMMIT_END = 23
-FOLLOWER_PREFIX_LEN = COMMIT_END + len(" | Followers:")  # 36
+COMMIT_END = 22
+FOLLOWER_PREFIX_LEN = COMMIT_END + len(" | Followers:")  # 35
 FOLLOWER_END = RIGHT_END
+# Band 3 row 2 left half.
 CONTRIBUTIONS_PREFIX = ". Contributions:"
-CONTRIBUTIONS_END = RIGHT_END
+CONTRIBUTIONS_END = 30
+# Band 3 row 2 right half (x = LOC_X).
 LOC_PREFIX = ". Lines of Code:"
 LOC_SUFFIX_LEN = len(" (") + len("++, ") + len("--)")  # 9
-LOC_END = RIGHT_END
+LOC_END = 58
 
 # Every ID that today.py updates must exist in both SVG files.
 DYNAMIC_IDS = (
@@ -628,8 +638,9 @@ def build_updates(stats: dict, username: str, title_name: str = "Yash Palav") ->
         ),
     }
     description = (
-        f"Neofetch-style terminal card for {title_name} (@{username}): animated pixel-art avatar on the left; "
-        f"profile rows, contact links and live GitHub stats on the right. "
+        f"Neofetch-style three-band terminal card for {title_name} (@{username}) below an animated "
+        f"pixel-art avatar banner. Band 1: profile rows and contact links. Band 2: stack and projects. "
+        f"Band 3: live GitHub stats. "
         f"Uptime {stats['uptime']}; {stats['repos']:,} repositories "
         f"({stats['contributed']:,} contributed to), {stats['stars']:,} stars, "
         f"{stats['commits']:,} default-branch commits, {stats['contributions']:,} total "
