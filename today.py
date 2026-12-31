@@ -40,32 +40,35 @@ REQUEST_TIMEOUT = 30
 MAX_RETRIES = 3
 MAX_RATE_WAIT = 90  # seconds; longer rate-limit windows abort the run cleanly
 
-# Layout constants — these must match the text grid in both SVG files.
-# One character cell is 16px * 0.6 = 9.6px wide; RIGHT_X=392 and MAX_COLS=62
-# ends at 987.2px, inside the 1000px card.
-RIGHT_X = 392
-TOP_Y = 30
+# Layout constants — these must match the two-column text grid in both SVG files.
+# The card is 908x296 with font-size 13 (one cell = 13px * 0.6 = 7.8px wide).
+# Left column: x=18, 56 cells, ends at 454.8px. Divider at x=473.5.
+# Right column: x=492.2, 51 cells, ends at 890.0px, inside 908px.
+LEFT_X = 18
+RIGHT_X = 492.2
+TOP_Y = 32
 LINE_HEIGHT = 20
-MAX_COLS = 62
+LEFT_END = 56
+RIGHT_END = 51
 
-# Absolute end columns (in monospace characters from RIGHT_X) for each value.
+# Absolute end columns (in monospace characters from each column's x) per value.
 UPTIME_PREFIX = ". Uptime:"
-UPTIME_END = 62
+UPTIME_END = LEFT_END
 REPO_PREFIX = ". Repos:"
-REPO_END = 18
-CONTRIB_PREFIX_LEN = 18 + len(" {Contributed: ")  # 33
-CONTRIB_END = 42
-STAR_PREFIX_LEN = CONTRIB_END + len("} | Stars:")  # 52
-STAR_END = 62
+REPO_END = 14
+CONTRIB_PREFIX_LEN = REPO_END + len(" {Contributed: ")  # 29
+CONTRIB_END = 35
+STAR_PREFIX_LEN = CONTRIB_END + len("} | Stars:")  # 45
+STAR_END = RIGHT_END
 COMMIT_PREFIX = ". Commits:"
 COMMIT_END = 23
 FOLLOWER_PREFIX_LEN = COMMIT_END + len(" | Followers:")  # 36
-FOLLOWER_END = 62
+FOLLOWER_END = RIGHT_END
 CONTRIBUTIONS_PREFIX = ". Contributions:"
-CONTRIBUTIONS_END = 62
+CONTRIBUTIONS_END = RIGHT_END
 LOC_PREFIX = ". Lines of Code:"
 LOC_SUFFIX_LEN = len(" (") + len("++, ") + len("--)")  # 9
-LOC_END = 62
+LOC_END = RIGHT_END
 
 # Every ID that today.py updates must exist in both SVG files.
 DYNAMIC_IDS = (
@@ -573,14 +576,19 @@ def format_gap(gap: int) -> str:
 
 
 def leader_gap(prefix_len: int, value_len: int, end_col: int) -> str:
-    """Dotted leader so that prefix + leader + value ends at ``end_col``."""
+    """Dotted leader so that prefix + leader + value ends at ``end_col``.
+
+    A value with no room left still gets one space, so it never touches the
+    colon; the line then runs one character past its column edge.
+    """
     gap = end_col - prefix_len - value_len
-    if gap < 0:
+    if gap < 1:
         log(
             f"  ! warning: value of {value_len} characters overflows its "
-            f"{end_col}-column cell by {-gap}; no dots are drawn"
+            f"{end_col}-column cell by {1 - gap}; using a single space"
         )
-    return format_gap(max(0, gap))
+        return " "
+    return format_gap(gap)
 
 
 def set_text(element, text: str) -> None:
